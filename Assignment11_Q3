@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+int main(){
+    char text[100],sequence[4], a;
+    cout<< "Enter a string: ";
+    cin>>text;
+    cout<<"Enter a 3 character sequence to search: ";
+    cin>>sequence;
+    int i = 0;
+    while(text[i] != '\0' || a != '\0'){
+        if (text[i] == sequence[0] && text[i + 1] == sequence[1] && text[i + 2] == sequence[2]){
+                    cout<<"=== Sequence found in text ===";
+                    a = '\0';
+            break;
+        }
+        i++;
+    }
+    if(a != '\0'){
+        cout<<"=== Sequence not found in text ===";}
+    
+    return 0;
+}

@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+int main(){
+float *sales = new float[100];
+for(int i=0; i<100; i++){
+    sales[i] = i;
+}
+float *newsales = new float[200];
+for(int i=0; i<100; i++){
+    newsales[i] = sales[i];
+}
+delete[] sales;
+sales = newsales;
+delete[] newsales;
+for(int i=100; i<200; i++){
+    sales[i] = 2*i;
+}
+}
